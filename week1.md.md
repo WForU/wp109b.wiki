@@ -1,7 +1,7 @@
  <!DOCTYPE html>
 <html>
 <head>
-<h1>Week 1<h/1>
+Week 1
 </head>
 <body>
 

@@ -5,5 +5,14 @@
 * # [week5](week5.md)
 * # [week8](week8.md)
 * # [week9](week9.md)
+* # [week10](week10.md)
+* # [week11](week11.md)
+* # [week12](week12.md)
+* # [week13](week13.md)
+* # [week14](week14.md)
+* # [week15](week15.md)
+* # [week16](week16.md)
+* # [week17](week17.md)
+
 
 

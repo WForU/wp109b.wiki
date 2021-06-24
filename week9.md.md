@@ -1,4 +1,3 @@
-<h1>JavaScript<h/1>
 
 <h1>JavaScript Programs<h/1>
 <p>A computer program is a list of "instructions" to be "executed" by a computer.

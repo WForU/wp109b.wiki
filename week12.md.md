@@ -21,9 +21,9 @@ Inside the function, the arguments (the parameters) behave as local variables.
 <p>~Function Invocation
 <p>The code inside the function will execute when "something" invokes (calls) the function:
 
-    When an event occurs (when a user clicks a button)
-    When it is invoked (called) from JavaScript code
-    Automatically (self invoked)
+<p>When an event occurs (when a user clicks a button)
+<p>When it is invoked (called) from JavaScript code
+<p>Automatically (self invoked)
 
 <p>~Function Returns
 <p>When JavaScript reaches a return statement, the function will stop executing.
